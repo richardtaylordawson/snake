@@ -706,7 +706,7 @@ __metadata:
   dependencies:
     prettier: "npm:^3.9.4"
     sass: "npm:^1.101.0"
-    vite: "npm:^8.0.16"
+    vite: "npm:^8.3.7"
   languageName: unknown
   linkType: soft
 
@@ -741,7 +741,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.0.16":
+"vite@npm:^8.3.7":
   version: 8.4.4
   resolution: "vite@npm:8.4.4"
   dependencies:
